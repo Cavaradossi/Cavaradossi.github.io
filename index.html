@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cavaradossi's personal website.">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>Cavaradossi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f4ef;
+      --ink: #1d1d1b;
+      --muted: #6b6a65;
+      --line: rgba(29, 29, 27, 0.14);
+      --card: rgba(255, 255, 255, 0.62);
+      --accent: #b5482d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131311;
+        --ink: #f2efe8;
+        --muted: #a8a49a;
+        --line: rgba(242, 239, 232, 0.16);
+        --card: rgba(255, 255, 255, 0.045);
+        --accent: #e68a6f;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background:
+        radial-gradient(900px 500px at 15% 0%, rgba(181, 72, 45, 0.12), transparent 65%),
+        radial-gradient(700px 500px at 100% 100%, rgba(61, 107, 128, 0.12), transparent 65%),
+        var(--bg);
+      color: var(--ink);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(100%, 680px);
+      padding: clamp(28px, 6vw, 64px);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--card);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.06);
+    }
+    .eyebrow {
+      margin: 0 0 20px;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      max-width: 12ch;
+      font-family: Georgia, "Times New Roman", "Noto Serif SC", serif;
+      font-size: clamp(2.4rem, 8vw, 4.5rem);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -0.035em;
+    }
+    .lead {
+      max-width: 46ch;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.5vw, 1.12rem);
+      line-height: 1.75;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 36px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 20px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+    }
+    .btn:hover { transform: translateY(-2px); border-color: var(--ink); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .btn.primary { border-color: var(--ink); background: var(--ink); color: var(--bg); }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Personal website</p>
+    <h1>Hi, I'm Cavaradossi.</h1>
+    <p class="lead">Welcome to my corner of the internet. This site is just getting started — more to come soon.</p>
+    <nav class="actions" aria-label="Links">
+      <a class="btn primary" href="https://github.com/Cavaradossi" rel="me noopener">GitHub</a>
+      <a class="btn" href="https://github.com/Cavaradossi?tab=repositories">Projects</a>
+    </nav>
+    <footer>© 2026 Cavaradossi</footer>
+  </main>
+</body>
+</html>
